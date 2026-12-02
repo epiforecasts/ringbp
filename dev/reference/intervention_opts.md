@@ -55,8 +55,8 @@ intervention_opts(quarantine = FALSE)
 #> $test_sensitivity
 #> function (t) 
 #> rep(x, length(t))
-#> <bytecode: 0x5f0d18072400>
-#> <environment: 0x5f0d1776d330>
+#> <bytecode: 0x5d29e627a190>
+#> <environment: 0x5d29e6b4ccc8>
 #> 
 #> attr(,"class")
 #> [1] "ringbp_intervention_opts"
@@ -69,8 +69,8 @@ intervention_opts(quarantine = TRUE)
 #> $test_sensitivity
 #> function (t) 
 #> rep(x, length(t))
-#> <bytecode: 0x5f0d18072400>
-#> <environment: 0x5f0d168ae488>
+#> <bytecode: 0x5d29e627a190>
+#> <environment: 0x5d29e5a132b8>
 #> 
 #> attr(,"class")
 #> [1] "ringbp_intervention_opts"
@@ -83,8 +83,8 @@ intervention_opts(test_sensitivity = 0.8)
 #> $test_sensitivity
 #> function (t) 
 #> rep(x, length(t))
-#> <bytecode: 0x5f0d18072400>
-#> <environment: 0x5f0d14962568>
+#> <bytecode: 0x5d29e627a190>
+#> <environment: 0x5d29e2c69dc0>
 #> 
 #> attr(,"class")
 #> [1] "ringbp_intervention_opts"
@@ -100,7 +100,7 @@ intervention_opts(
 #> $test_sensitivity
 #> function (t) 
 #> ifelse(t > 30, yes = 0.8, no = 0.5)
-#> <environment: 0x5f0d165f6668>
+#> <environment: 0x5d29e6d26620>
 #> 
 #> attr(,"class")
 #> [1] "ringbp_intervention_opts"

@@ -85,8 +85,8 @@ event_prob_opts(
 #> $symptomatic_traced
 #> function (t) 
 #> rep(x, length(t))
-#> <bytecode: 0x5f0d18072400>
-#> <environment: 0x5f0d18aa8550>
+#> <bytecode: 0x5d29e627a190>
+#> <environment: 0x5d29e374aee0>
 #> 
 #> $symptomatic_self_isolate
 #> [1] 0
@@ -113,7 +113,7 @@ event_prob_opts(
 #> $symptomatic_traced
 #> function (t) 
 #> ifelse(t < 30, 0, 0.5)
-#> <environment: 0x5f0d18a9ccc0>
+#> <environment: 0x5d29e3741570>
 #> 
 #> $symptomatic_self_isolate
 #> [1] 0
